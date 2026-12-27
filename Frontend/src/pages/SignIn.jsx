@@ -6,7 +6,7 @@ import { useDispatch } from 'react-redux'
 import { setUserData } from '../redux/userSlice'
 
 const serverUrl = (
-  import.meta.env.VITE_SERVER_URL || 'http://localhost:8000'
+  import.meta.env.VITE_SERVER_URL || 'http://localhost:5000'
 ).replace(/\/$/, '')
 
 function SignIn() {

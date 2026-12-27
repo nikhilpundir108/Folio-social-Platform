@@ -22,7 +22,7 @@ function ForgetPassword() {
   const handleStep1 = async () => {
     setErrorMessage('')
     try {
-      const response = await axios.post('http://localhost:8000/api/auth/send-otp', { email })
+      const response = await axios.post('http://localhost:5000/api/auth/send-otp', { email })
       console.log(response.data)
       setStep(2)
     } catch (error) {
@@ -34,7 +34,7 @@ function ForgetPassword() {
   const handleStep2 = async () => {
     setErrorMessage('')
     try {
-      const response = await axios.post('http://localhost:8000/api/auth/verify-otp', { email, otp })
+      const response = await axios.post('http://localhost:5000/api/auth/verify-otp', { email, otp })
       console.log(response.data)
       setStep(3)
     } catch (error) {
@@ -46,7 +46,7 @@ function ForgetPassword() {
   const handleStep3 = async () => {
     setErrorMessage('')
     try {
-      const response = await axios.post('http://localhost:8000/api/auth/reset-password', { email, newPassword })
+      const response = await axios.post('http://localhost:5000/api/auth/reset-password', { email, newPassword })
       console.log(response.data)
     } catch (error) {
       console.error('Error resetting password:', error)
